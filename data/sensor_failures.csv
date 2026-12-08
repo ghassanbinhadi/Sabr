@@ -1,0 +1,13 @@
+sensor,lab,units_tested,failures
+DHT-type Humidity,Lab 1,40,5
+DHT-type Humidity,Lab 2,55,7
+Ultrasonic,Lab 1,40,3
+Ultrasonic,Lab 2,55,4
+PIR Motion,Lab 1,40,2
+PIR Motion,Lab 2,55,3
+Gas,Lab 1,40,6
+Gas,Lab 2,55,10
+Thermistor,Lab 1,40,1
+Thermistor,Lab 2,55,1
+IMU,Lab 1,40,2
+IMU,Lab 2,55,3

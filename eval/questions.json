@@ -1,0 +1,302 @@
+[
+  {
+    "question": "Analyze the performance of different microcontrollers",
+    "dataset": "microcontrollers",
+    "tool": "performance",
+    "metric": null
+  },
+  {
+    "question": "How well does each MCU perform overall?",
+    "dataset": "microcontrollers",
+    "tool": "performance",
+    "metric": null
+  },
+  {
+    "question": "Give me an overview of the microcontroller results",
+    "dataset": "microcontrollers",
+    "tool": "performance",
+    "metric": null
+  },
+  {
+    "question": "Which microcontroller is the best?",
+    "dataset": "microcontrollers",
+    "tool": "performance",
+    "metric": null
+  },
+  {
+    "question": "Average execution time of each microcontroller",
+    "dataset": "microcontrollers",
+    "tool": "aggregate",
+    "metric": "execution_time_ms"
+  },
+  {
+    "question": "Which MCU has the highest benchmark score?",
+    "dataset": "microcontrollers",
+    "tool": "aggregate",
+    "metric": "benchmark_score"
+  },
+  {
+    "question": "Compare the power consumption of these IoT devices",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "power_consumption_mw"
+  },
+  {
+    "question": "Which IoT device drains the most power?",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "power_consumption_mw"
+  },
+  {
+    "question": "Which gadget is the most energy hungry?",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "power_consumption_mw"
+  },
+  {
+    "question": "Average battery life per device",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "battery_life_hours"
+  },
+  {
+    "question": "How long do the batteries last on each IoT node?",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "battery_life_hours"
+  },
+  {
+    "question": "What is the mean voltage of the IoT devices?",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "voltage_v"
+  },
+  {
+    "question": "Identify the sensors with the highest failure rates",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "Which sensor is least reliable?",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "Which sensors keep breaking?",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "Show defect percentages for every sensor",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "Top 3 sensors by failure rate",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "Generate a graph showing temperature variations",
+    "dataset": "temperature_log",
+    "tool": "trend",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Plot how the temperature changed over time",
+    "dataset": "temperature_log",
+    "tool": "trend",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Show me the temperature history for each location",
+    "dataset": "temperature_log",
+    "tool": "trend",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Did the server room get hotter?",
+    "dataset": "temperature_log",
+    "tool": "trend",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Average temperature per location",
+    "dataset": "temperature_log",
+    "tool": "aggregate",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Find unusual temperature readings",
+    "dataset": "temperature_log",
+    "tool": "anomalies",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Are there any temperature spikes?",
+    "dataset": "temperature_log",
+    "tool": "anomalies",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Detect outliers in the response time of the embedded systems",
+    "dataset": "embedded_systems",
+    "tool": "anomalies",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "Find the laboratory equipment that requires maintenance",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "What lab instruments are overdue for service?",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "Which equipment needs calibration?",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "Is anything in the lab due for a check-up?",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "What should I repair this month?",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "Calculate the average response time of each embedded system",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "Which embedded system responds the fastest?",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "Mean latency per system",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "How quick is each embedded system on average?",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "Average CPU load of the embedded systems",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "cpu_load_percent"
+  },
+  {
+    "question": "احسب متوسط زمن الاستجابة لكل نظام مدمج",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "قارن استهلاك الطاقة لأجهزة إنترنت الأشياء",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "power_consumption_mw"
+  },
+  {
+    "question": "ما هي الحساسات الأكثر في معدل الفشل",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "ارسم تغير درجات الحرارة",
+    "dataset": "temperature_log",
+    "tool": "trend",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "ما هي المعدات التي تحتاج الى تصليح",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "Which IoT device lasts longest on a 2000 mAh battery at 5V?",
+    "dataset": "iot_devices",
+    "tool": "battery_life",
+    "metric": null
+  },
+  {
+    "question": "Estimate battery life of each IoT device on a 1000 mAh battery at 3.3V",
+    "dataset": "iot_devices",
+    "tool": "battery_life",
+    "metric": null
+  },
+  {
+    "question": "Which IoT device lasts longest on a 5000 mAh battery at 3.3V?",
+    "dataset": "iot_devices",
+    "tool": "battery_life",
+    "metric": null
+  },
+  {
+    "question": "ما هو جهاز إنترنت الأشياء الذي يدوم اطول على بطارية 2000 mAh عند 5V؟",
+    "dataset": "iot_devices",
+    "tool": "battery_life",
+    "metric": null
+  },
+  {
+    "question": "Compare the average power consumption of IoT devices",
+    "dataset": "iot_devices",
+    "tool": "aggregate",
+    "metric": "power_consumption_mw"
+  },
+  {
+    "question": "Show the average response time of each embedded system",
+    "dataset": "embedded_systems",
+    "tool": "aggregate",
+    "metric": "response_time_ms"
+  },
+  {
+    "question": "Which sensor has the highest failure rate?",
+    "dataset": "sensor_failures",
+    "tool": "failure_rate",
+    "metric": null
+  },
+  {
+    "question": "Show temperature anomalies in the temperature log",
+    "dataset": "temperature_log",
+    "tool": "anomalies",
+    "metric": "temperature_c"
+  },
+  {
+    "question": "Which lab equipment is overdue for maintenance?",
+    "dataset": "lab_equipment",
+    "tool": "maintenance",
+    "metric": null
+  },
+  {
+    "question": "Analyze performance of the microcontrollers",
+    "dataset": "microcontrollers",
+    "tool": "performance",
+    "metric": null
+  }
+]

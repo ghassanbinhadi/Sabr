@@ -1,0 +1,51 @@
+﻿no,question,result,dataset,tool,metric,message
+1,Analyze the performance of different microcontrollers,correct,microcontrollers,performance,,
+2,How well does each MCU perform overall?,correct,microcontrollers,performance,,
+3,Give me an overview of the microcontroller results,correct,microcontrollers,performance,,
+4,Which microcontroller is the best?,correct,microcontrollers,performance,,
+5,Average execution time of each microcontroller,correct,microcontrollers,aggregate,execution_time_ms,
+6,Which MCU has the highest benchmark score?,correct,microcontrollers,aggregate,benchmark_score,
+7,Compare the power consumption of these IoT devices,correct,iot_devices,aggregate,power_consumption_mw,
+8,Which IoT device drains the most power?,correct,iot_devices,aggregate,power_consumption_mw,
+9,Which gadget is the most energy hungry?,wrong,,,,Which dataset do you mean?
+10,Average battery life per device,correct,iot_devices,aggregate,battery_life_hours,
+11,How long do the batteries last on each IoT node?,wrong,,,,"I did not understand the request. Try words such as analyze, compare, average, failure rate, graph, anomalies or maintenance."
+12,What is the mean voltage of the IoT devices?,correct,iot_devices,aggregate,voltage_v,
+13,Identify the sensors with the highest failure rates,correct,sensor_failures,failure_rate,,
+14,Which sensor is least reliable?,correct,sensor_failures,failure_rate,,
+15,Which sensors keep breaking?,wrong,,,,"I did not understand the request. Try words such as analyze, compare, average, failure rate, graph, anomalies or maintenance."
+16,Show defect percentages for every sensor,correct,sensor_failures,failure_rate,,
+17,Top 3 sensors by failure rate,correct,sensor_failures,failure_rate,,
+18,Generate a graph showing temperature variations,correct,temperature_log,trend,temperature_c,
+19,Plot how the temperature changed over time,correct,temperature_log,trend,temperature_c,
+20,Show me the temperature history for each location,correct,temperature_log,trend,temperature_c,
+21,Did the server room get hotter?,wrong,,,,"I did not understand the request. Try words such as analyze, compare, average, failure rate, graph, anomalies or maintenance."
+22,Average temperature per location,correct,temperature_log,aggregate,temperature_c,
+23,Find unusual temperature readings,correct,temperature_log,anomalies,temperature_c,
+24,Are there any temperature spikes?,correct,temperature_log,anomalies,temperature_c,
+25,Detect outliers in the response time of the embedded systems,correct,embedded_systems,anomalies,response_time_ms,
+26,Find the laboratory equipment that requires maintenance,correct,lab_equipment,maintenance,,
+27,What lab instruments are overdue for service?,correct,lab_equipment,maintenance,,
+28,Which equipment needs calibration?,correct,lab_equipment,maintenance,,
+29,Is anything in the lab due for a check-up?,wrong,,,,"I did not understand the request. Try words such as analyze, compare, average, failure rate, graph, anomalies or maintenance."
+30,What should I repair this month?,correct,lab_equipment,maintenance,,
+31,Calculate the average response time of each embedded system,correct,embedded_systems,aggregate,response_time_ms,
+32,Which embedded system responds the fastest?,wrong,,,,Which measurement in 'embedded_systems' do you mean?
+33,Mean latency per system,correct,embedded_systems,aggregate,response_time_ms,
+34,How quick is each embedded system on average?,wrong,,,,Which measurement in 'embedded_systems' do you mean?
+35,Average CPU load of the embedded systems,correct,embedded_systems,aggregate,cpu_load_percent,
+36,احسب متوسط زمن الاستجابة لكل نظام مدمج,correct,embedded_systems,aggregate,response_time_ms,
+37,قارن استهلاك الطاقة لأجهزة إنترنت الأشياء,correct,iot_devices,aggregate,power_consumption_mw,
+38,ما هي الحساسات الأكثر في معدل الفشل,correct,sensor_failures,failure_rate,,
+39,ارسم تغير درجات الحرارة,correct,temperature_log,trend,temperature_c,
+40,ما هي المعدات التي تحتاج الى تصليح,wrong,,,,"I did not understand the request. Try words such as analyze, compare, average, failure rate, graph, anomalies or maintenance."
+41,Which IoT device lasts longest on a 2000 mAh battery at 5V?,correct,iot_devices,battery_life,,
+42,Estimate battery life of each IoT device on a 1000 mAh battery at 3.3V,correct,iot_devices,battery_life,,
+43,Which IoT device lasts longest on a 5000 mAh battery at 3.3V?,correct,iot_devices,battery_life,,
+44,ما هو جهاز إنترنت الأشياء الذي يدوم اطول على بطارية 2000 mAh عند 5V؟,correct,iot_devices,battery_life,,
+45,Compare the average power consumption of IoT devices,correct,iot_devices,aggregate,power_consumption_mw,
+46,Show the average response time of each embedded system,correct,embedded_systems,aggregate,response_time_ms,
+47,Which sensor has the highest failure rate?,correct,sensor_failures,failure_rate,,
+48,Show temperature anomalies in the temperature log,correct,temperature_log,anomalies,temperature_c,
+49,Which lab equipment is overdue for maintenance?,correct,lab_equipment,maintenance,,
+50,Analyze performance of the microcontrollers,correct,microcontrollers,performance,,

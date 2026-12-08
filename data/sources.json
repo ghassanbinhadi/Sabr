@@ -1,0 +1,8 @@
+{
+ "microcontrollers": "REAL: MLPerf Tiny v1.2 published results (github.com/mlcommons/tiny_results_v1.2, Apache 2.0). Latency = 1000 / throughput.",
+ "embedded_systems": "REAL: same MLPerf Tiny v1.2 results; response time means inference latency.",
+ "temperature_log": "REAL: Numenta Anomaly Benchmark (github.com/numenta/NAB), averaged per hour. Unit as recorded in the source.",
+ "iot_devices": "SYNTHETIC sample made for testing, not measurements.",
+ "sensor_failures": "SYNTHETIC sample made for testing, not measurements.",
+ "lab_equipment": "SYNTHETIC sample made for testing, not real records."
+}

@@ -1,0 +1,17 @@
+system,task,response_time_ms
+EK-RA8D1,anomaly detection,0.531
+EK-RA8D1,image classification,8.478
+EK-RA8D1,keyword spotting,3.465
+EK-RA8D1,visual wake words,13.393
+NUCLEO-H7A3ZI-Q,anomaly detection,1.225
+NUCLEO-H7A3ZI-Q,image classification,40.845
+NUCLEO-H7A3ZI-Q,keyword spotting,11.318
+NUCLEO-H7A3ZI-Q,visual wake words,23.804
+NUCLEO-L4R5ZI,anomaly detection,5.261
+NUCLEO-L4R5ZI,image classification,165.125
+NUCLEO-L4R5ZI,keyword spotting,43.187
+NUCLEO-L4R5ZI,visual wake words,88.928
+NUCLEO-U575ZI-Q,anomaly detection,3.429
+NUCLEO-U575ZI-Q,image classification,111.074
+NUCLEO-U575ZI-Q,keyword spotting,29.056
+NUCLEO-U575ZI-Q,visual wake words,59.277

@@ -1,0 +1,17 @@
+microcontroller,task,clock_speed_mhz,latency_ms,throughput_inf_per_s,energy_uj_per_inference
+EK-RA8D1,anomaly detection,480.0,0.531,1884.138,
+EK-RA8D1,image classification,480.0,8.478,117.948,
+EK-RA8D1,keyword spotting,480.0,3.465,288.611,
+EK-RA8D1,visual wake words,480.0,13.393,74.665,
+NUCLEO-H7A3ZI-Q,anomaly detection,280.0,1.225,816.004,165.728
+NUCLEO-H7A3ZI-Q,image classification,280.0,40.845,24.483,5090.283
+NUCLEO-H7A3ZI-Q,keyword spotting,280.0,11.318,88.356,1375.599
+NUCLEO-H7A3ZI-Q,visual wake words,280.0,23.804,42.009,2965.461
+NUCLEO-L4R5ZI,anomaly detection,120.0,5.261,190.086,203.368
+NUCLEO-L4R5ZI,image classification,120.0,165.125,6.056,6919.375
+NUCLEO-L4R5ZI,keyword spotting,120.0,43.187,23.155,1820.454
+NUCLEO-L4R5ZI,visual wake words,120.0,88.928,11.245,3894.566
+NUCLEO-U575ZI-Q,anomaly detection,160.0,3.429,291.589,81.875
+NUCLEO-U575ZI-Q,image classification,160.0,111.074,9.003,2578.969
+NUCLEO-U575ZI-Q,keyword spotting,160.0,29.056,34.416,656.163
+NUCLEO-U575ZI-Q,visual wake words,160.0,59.277,16.87,1354.685

@@ -1,0 +1,9 @@
+equipment_id,equipment_name,status,last_maintenance_date,maintenance_interval_days
+EQ-01,Oscilloscope 1,OK,2026-10-22,180
+EQ-02,Oscilloscope 2,OK,2026-04-25,180
+EQ-03,Function Generator,Faulty,2026-10-02,365
+EQ-04,DC Power Supply,OK,2025-12-16,365
+EQ-05,Logic Analyzer,OK,2026-08-23,180
+EQ-06,Soldering Station,Needs calibration,2026-11-01,90
+EQ-07,Digital Multimeter,OK,2025-10-27,365
+EQ-08,3D Printer,OK,2026-11-11,60
