@@ -46,12 +46,12 @@ English or Arabic. Follow up with "now show only Lab 2" or "top 3". Chain up to 
 
 ## New features
 - **Baseline comparison:** aggregate/performance results compare items to a median (or selected) reference within the same dataset, with source label.
-- **Explain why:** cautious “may be related to” note using only other numeric columns in the same dataset.
+- **Explain why:** cautious “may be related to” note using only other numeric columns in the same dataset, shown as a “Why (possible reason)” section.
 - **Data quality report:** upload report (missing, duplicates, constants, mixed units, impossible readings) and “Create cleaned copy” (original never changed).
-- **Chart selector:** bar/line/scatter/histogram/box (whitelisted; validated for data fit).
-- **Compare two files:** `/api/compare` compares two accessible datasets by key column with difference/percent change.
-- **What-if battery life:** estimate = capacity_mAh × usable_fraction / average_current_mA (or power/voltage conversion); shows formula/assumptions.
-- **Saved questions:** instructors can save/list/delete questions via API; students can list and run them via normal ask flow.
+- **Chart types:** bar/line/scatter/histogram/box via the API (`chart_type`); the on-page picker was removed on request.
+- **Compare two files:** `/api/compare` plus an on-page panel; compares two accessible datasets by key column with difference/percent change.
+- **What-if battery life:** estimate = capacity_mAh × usable_fraction / average_current_mA (or power/voltage conversion); shows formula/assumptions and is available from the saved examples.
+- **Saved questions:** instructors can save/delete questions; students can run them from the sidebar (results always use current data).
 
 ## Desktop packaging (PyInstaller)
 Build on the target OS (not cross-platform):
@@ -65,6 +65,20 @@ User data (SQLite DB/uploads) is stored in a per-user folder, not inside the pro
 - Linux: `~/.local/share/Sabr`
 
 Packaging was not executed/tested in this environment; build on each OS and verify.
+
+## Deploy on Render (web)
+`render.yaml` is a Blueprint for a Python web service:
+- Build: `pip install -r requirements.txt` (includes gunicorn)
+- Start: `gunicorn --bind 0.0.0.0:$PORT --workers 2 --timeout 120 app:app`
+- Set `GROQ_API_KEY` / `GEMINI_API_KEY` (optional) in the Render dashboard, never in the repo.
+
+In the Render Dashboard: **New → Blueprint → pick the repository** that contains this project.
+Render reads `render.yaml` and creates the `sabr` service at `https://<name>.onrender.com`.
+
+Free plan warning: the filesystem is ephemeral, so SQLite data (users, uploads, saved questions)
+resets on every deploy or restart. For persistence, use a paid instance and enable the `disk`
+block in `render.yaml` with `DSS_DB=/var/data/dss.sqlite`. After the first deploy, create an
+instructor with `python manage.py instructor NAME` from the Render shell.
 
 ## Limits
 For use on your own computer (no HTTPS or login-attempt limit). The offline planner depends on keywords.

@@ -1,0 +1,37 @@
+# Render Blueprint for Sabr (Flask + SQLite).
+# Deploy: Render Dashboard -> New -> Blueprint -> pick this repository.
+#
+# Notes
+# - Free web services have an ephemeral filesystem: users, uploads and saved
+#   questions reset on every deploy/restart. For persistent data, switch to a
+#   paid instance and uncomment the `disk` block below (plus DSS_DB).
+# - AI keys are secrets; set them in the Render dashboard, never in this file.
+services:
+  - type: web
+    name: sabr
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT --workers 2 --timeout 120 --access-logfile - app:app
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11.9"
+      # Optional free AI planner (leave unset to stay fully offline):
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: LLM_PROVIDER
+        sync: false
+      - key: LLM_MODEL
+        sync: false
+    # Uncomment on a paid instance for persistent SQLite storage:
+    # disk:
+    #   name: sabr-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    # and add:
+    #   - key: DSS_DB
+    #     value: /var/data/dss.sqlite
